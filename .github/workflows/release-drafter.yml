@@ -19,7 +19,7 @@ jobs:
       tag-name: ${{ steps.release-drafter.outputs.tag_name }}
     steps:
       - id: release-drafter
-        uses: release-drafter/release-drafter@v7
+        uses: release-drafter/release-drafter@v8
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
